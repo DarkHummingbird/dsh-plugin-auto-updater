@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Plugin auto-updater",
+    "description": "Checks installed third-party npm plugins on a schedule and installs newer DSH-compatible releases in the background. Official bundles follow the DSH version; Git and local installs are not touched. By default it waits until a stable release is 24 hours old, updates disabled plugin rows too, and does not auto-approve build scripts."
+  }
+}

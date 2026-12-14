@@ -1,0 +1,13 @@
+- insert:
+    - id: plugin-auto-updater
+      name: dsh-plugin-auto-updater
+      config:
+        enabled: true
+        autoUpdate: true
+        checkIntervalMinutes: 1440
+        checkOnStart: true
+        startDelaySeconds: 30
+        includePrerelease: false
+        minimumReleaseAgeHours: 24
+        includeDisabled: true
+        autoApproveBuildScripts: false

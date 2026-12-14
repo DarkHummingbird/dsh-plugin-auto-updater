@@ -1,0 +1,48 @@
+{
+  "name": "dsh-plugin-auto-updater",
+  "version": "0.1.0",
+  "description": "Checks installed third-party npm plugins on a schedule and installs newer DSH-compatible releases in the background. Official bundles follow DSH; Git and local installs are skipped.",
+  "license": "MIT",
+  "author": "DarkHummingbird",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "plugin-updater",
+    "auto-update"
+  ],
+  "homepage": "https://github.com/DarkHummingbird/dsh-plugin-auto-updater#readme",
+  "bugs": {
+    "url": "https://github.com/DarkHummingbird/dsh-plugin-auto-updater/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DarkHummingbird/dsh-plugin-auto-updater.git"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/updater.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
